@@ -1,0 +1,55 @@
+{
+  "name": "Archivum",
+  "version": "1.0.0",
+  "description": "Jednostka Archiwalna ODS-Soft - System archiwizacji plików i folderów",
+  "company": "ODS-Soft",
+  "apiUrl": "https://VXnet0x0.github.io/Archive-API",
+  "settings": {
+    "maxFileSize": 7340032000000,
+    "maxStorageSize": 7340032000000,
+    "maxFileSizeDisplay": "7 TB",
+    "allowedFileTypes": ["*"],
+    "storageType": "localStorage",
+    "encryption": false,
+    "compression": false,
+    "allowFolderUpload": true,
+    "allowMultipleFiles": true
+  },
+  "features": {
+    "fileUpload": true,
+    "folderUpload": true,
+    "fileDownload": true,
+    "fileDelete": true,
+    "fileRename": true,
+    "folderManagement": true,
+    "createFolders": true,
+    "search": true,
+    "filters": true,
+    "dragAndDrop": true,
+    "contextMenu": true
+  },
+  "endpoints": {
+    "api": "./api/",
+    "files": "./files/",
+    "auth": "../login.html"
+  },
+  "limits": {
+    "maxFilesPerUser": -1,
+    "maxStoragePerUser": 7340032000000,
+    "maxFoldersPerUser": -1,
+    "maxFileSizeBytes": 7340032000000,
+    "storageLimitDisplay": "7 TB"
+  },
+  "ui": {
+    "theme": "light",
+    "primaryColor": "#1a1a1a",
+    "accentColor": "#666666",
+    "language": "pl",
+    "showCompanyBadge": true,
+    "companyName": "ODS-Soft"
+  },
+  "security": {
+    "requireAuth": true,
+    "sessionTimeout": 3600
+  }
+}
